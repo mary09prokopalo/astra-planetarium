@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASTRA — Observatory and Planetarium in Lviv</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="header-logo" href="#">ASTRA</a>
+    
+    <!-- Прапорець зберігає стан меню: відкрито чи закрито -->
+    <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+    <!-- Клік по іконці перемикає прапорець -->
+    <label class="burger" for="nav-toggle" aria-label="Відкрити меню"><span></span></label>
+    
+    <nav class="nav">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#planetarium">Planetarium</a>
+      <a class="nav-link" href="#events">Events</a>
+      <a class="nav-link" href="#observatory">Observatory</a>
+      <!-- Додаткові пункти: видно лише в бургер-меню на телефоні -->
+      <a class="nav-link nav-link-extra" href="#prices">Prices</a>
+      <a class="nav-link nav-link-extra" href="#schedule">Schedule</a>
+      <a class="nav-link nav-link-extra" href="#visit">Visit</a>
+      <a class="nav-link" href="#tickets">Tickets</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 00 HERO · фонове відео -->
+    <section class="hero">
+      <video class="hero-video"
+             poster="images/image_hero_poster.webp"
+             autoplay muted loop playsinline
+             aria-hidden="true">
+        <source src="images/planet_loop_x3_2k_for_hero.webm" type="video/webm">
+        <source src="images/planet_loop_x3_2k_for_hero.mp4" type="video/mp4">
+      </video>
+      <h1 class="hero-title">ASTRA</h1>
+      <p class="hero-subtitle">Observatory · Planetarium</p>
+      <p class="hero-slogan">Там де починається всесвіт</p>
+      <a class="button button-orbit" href="#tickets">Запланувати Візит</a>
+      <p class="hero-coords">49°50′ N · 24°01′ E</p>
+    </section>
+
+    <!-- 01 ABOUT  -->
+    <section class="about" id="about">
+      <h2 class="section-title"><span class="section-number">01</span> About ASTRA</h2>
+      <div class="about-text">
+          <p>ASTRA — сучасна обсерваторія у Львові, створена для тих, хто хоче не просто дивитися на зоряне небо, а досліджувати його.</p>
+          <p>Тут ви зможете спостерігати за небесними об'єктами через телескоп, вирушити у віртуальну подорож Всесвітом у планетарії та дізнатися більше про космос на наукових подіях.</p>
+        </div>
+    </section>
+
+    <!-- 02 PLANETARIUM -->
+    <section class="planetarium" id="planetarium">
+      <h2 class="section-title"><span class="section-number">02</span> Planetarium</h2>
+      <div class="cards-row">
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_solar.webp" alt="Сонце та планети Сонячної системи на орбітах" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Solar System</h3>
+          <div class="card-info">
+            <p class="card-info-text">Подорож від Сонця до Нептуна: планети, їхні супутники та пояс астероїдів.</p>
+            <p class="card-info-meta"><span>1 вересня – 30 листопада</span><span>40 min · 6+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_blackhole.webp" alt="Чорна діра із яскравим акреційним диском" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Black Holes</h3>
+          <div class="card-info">
+            <p class="card-info-text">Що відбувається за горизонтом подій і як науковці вперше зобразили чорну діру.</p>
+            <p class="card-info-meta"><span>5 вересня – 25 жовтня</span><span>45 min · 12+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_exoplanets.webp" alt="Екзопланета на тлі зеленої туманності" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Search for Life</h3>
+          <div class="card-info">
+            <p class="card-info-text">Екзопланети, зони життя та пошук слідів життя на далеких світах.</p>
+            <p class="card-info-meta"><span>12 вересня – 15 листопада</span><span>50 min · 10+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_moon.webp" alt="Повний Місяць із кольоровими ділянками поверхні" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Moon</h3>
+          <div class="card-info">
+            <p class="card-info-text">Від перших кроків людини до майбутніх баз: усе про нашого супутника.</p>
+            <p class="card-info-meta"><span>20 вересня – 20 грудня</span><span>35 min · 6+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+      </div>
+      <div class="cards-row">
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_mars.webp" alt="Марс із темним небом на задньому плані" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">New Home?</h3>
+          <div class="card-info">
+            <p class="card-info-text">Чи можна оселитися на Марсі? Умови на планеті та плани колонізації.</p>
+            <p class="card-info-meta"><span>1 жовтня – 31 грудня</span><span>45 min · 8+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_missions.webp" alt="Міжнародна космічна станція із сонячними панелями" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Space Missions</h3>
+          <div class="card-info">
+            <p class="card-info-text">Від перших супутників до майбутніх польотів.</p>
+            <p class="card-info-meta"><span>9 вересня – 18 жовтня</span><span>45 min · 8+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_universe.webp" alt="Чорна діра з яскравим струменем випромінювання" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Extreme Universe</h3>
+          <div class="card-info">
+            <p class="card-info-text">Пульсари, магнетари та квазари: найекстремальніші об’єкти космосу.</p>
+            <p class="card-info-meta"><span>15 жовтня – 30 листопада</span><span>50 min · 12+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img class="card-image" src="images/image_galaxy.webp" alt="Спіральна галактика з яскравим центром" width="760" height="760" loading="lazy" decoding="async">
+          <h3 class="card-title">Milky Way</h3>
+          <div class="card-info">
+            <p class="card-info-text">Наша галактика зсередини: спіральні рукави, центр і сусіди по Місцевій групі.</p>
+            <p class="card-info-meta"><span>1 листопада – 31 грудня</span><span>40 min · 8+</span></p>
+            <a class="button" href="#tickets">Квитки</a>
+          </div>
+        </article>
+      </div>
+      <a class="link-all" href="#">Переглянути всі програми →</a>
+    </section>
+
+    <!-- 03 EVENTS -->
+    <section class="events" id="events">
+      <h2 class="section-title"><span class="section-number">03</span> Events</h2>
+
+      <article class="event">
+        <img class="event-image" src="images/image_events1.webp" alt="Радіотелескопи під зоряним небом із слідами зірок" width="1400" height="788" loading="lazy" decoding="async">
+        <div class="event-info">
+          <p class="event-date">19 жовтня<br>Ми самі у Всесвіті?</p>
+          <p class="event-text">Відкрита лекція про пошук життя за межами Землі та планети, на яких воно може існувати. Екзопланети, умови для життя та питання, на яке людство досі не має остаточної відповіді.</p>
+          <div class="event-footer">
+            <span class="event-time">18:30 – 20:00</span>
+            <a class="button" href="#tickets">Зареєструватися</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="event event-reverse">
+        <img class="event-image" src="images/image_events2.webp" alt="Астрономи з телескопом спостерігають за нічним небом" width="1400" height="933" loading="lazy" decoding="async">
+        <div class="event-info">
+          <p class="event-date">26 жовтня<br>Ніч спостережень</p>
+          <p class="event-text">Вечір під відкритим небом разом з астрономами ASTRA. Спостерігаємо за планетами, сузір'ями та іншими об'єктами нічного неба через телескопи.</p>
+          <div class="event-footer">
+            <span class="event-time">20:30 – 23:00</span>
+            <a class="button" href="#tickets">Зареєструватися</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 04 OBSERVATORY -->
+    <section class="observatory" id="observatory">
+      <div class="observatory-content">
+        <div class="observatory-text">          
+          <h2 class="section-title"><span class="section-number">04</span> Observatory</h2>
+          <h3 class="observatory-heading">Спостерігай за справжнім небом</h3>
+          <p class="observatory-paragraph">В ASTRA ти можеш побачити космос не на екрані, а власними очима. Під час вечірніх спостережень ми відкриваємо телескопи для відвідувачів і разом досліджуємо те, що видно над Львовом цієї ночі.</p>
+        </div>
+        <img class="observatory-image" src="images/image_observatory.webp" alt="Зоряне небо з позначеним Місяцем над горизонтом" width="1238" height="1137" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- 05 PRICES -->
+    <section class="pricing" id="prices">
+      <h2 class="section-title"><span class="section-number">05</span> Prices</h2>
+      <p class="section-lead">Обери формат візиту: від одного сеансу до повного вечора з телескопом.</p>
+
+      <div class="pricing-grid">
+        <article class="plan">
+          <h3 class="plan-name">Planetarium</h3>
+          <p class="plan-text">Повнокупольний сеанс</p>
+          <p class="plan-price">250 ₴ <span class="plan-unit">/ особа</span></p>
+          <ul class="plan-list">
+            <li>Сеанс 45 хвилин</li>
+            <li>Програма на вибір</li>
+            <li>Місце під куполом</li>
+          </ul>
+          <a class="button button-ghost plan-button" href="#tickets">Обрати</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan-name">Observatory</h3>
+          <p class="plan-text">Вечірнє спостереження</p>
+          <p class="plan-price">300 ₴ <span class="plan-unit">/ особа</span></p>
+          <ul class="plan-list">
+            <li>Спостереження через телескоп</li>
+            <li>Розповідь астронома</li>
+            <li>Карта нічного неба</li>
+          </ul>
+          <a class="button button-ghost plan-button" href="#tickets">Обрати</a>
+        </article>
+
+        <article class="plan plan-featured">
+          <p class="plan-badge">Найпопулярніший</p>
+          <h3 class="plan-name">Combo</h3>
+          <p class="plan-text">Планетарій + обсерваторія</p>
+          <p class="plan-price">450 ₴ <span class="plan-unit">/ особа</span></p>
+          <ul class="plan-list">
+            <li>Сеанс у планетарії</li>
+            <li>Вечірнє спостереження</li>
+            <li>Знижка на другий візит</li>
+          </ul>
+          <a class="button button-accent plan-button" href="#tickets">Обрати</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 SCHEDULE -->
+    <section class="schedule" id="schedule">
+      <h2 class="section-title"><span class="section-number">06</span> Schedule</h2>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Розклад програм планетарію">
+        <table class="schedule-table">
+          <caption class="schedule-caption">Розклад програм планетарію</caption>
+          <thead>
+            <tr>
+              <th scope="col">Програма</th>
+              <th scope="col">Тривалість</th>
+              <th scope="col">Вік</th>
+              <th scope="col">Дні</th>
+              <th scope="col">Сеанси</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Solar System</th>
+              <td>40 хв</td>
+              <td>6+</td>
+              <td>Щодня</td>
+              <td>11:00, 15:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Black Holes</th>
+              <td>45 хв</td>
+              <td>12+</td>
+              <td>Пт – Нд</td>
+              <td>18:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Search for Life</th>
+              <td>45 хв</td>
+              <td>10+</td>
+              <td>Сб, Нд</td>
+              <td>16:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Moon</th>
+              <td>35 хв</td>
+              <td>6+</td>
+              <td>Щодня</td>
+              <td>12:00, 17:00</td>
+            </tr>
+            <tr>
+              <th scope="row">New Home?</th>
+              <td>50 хв</td>
+              <td>10+</td>
+              <td>Ср, Нд</td>
+              <td>17:30</td>
+            </tr>
+            <tr>
+              <th scope="row">Space Missions</th>
+              <td>45 хв</td>
+              <td>8+</td>
+              <td>Вт – Нд</td>
+              <td>14:00, 19:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Extreme Universe</th>
+              <td>45 хв</td>
+              <td>12+</td>
+              <td>Чт – Сб</td>
+              <td>19:30</td>
+            </tr>
+            <tr>
+              <th scope="row">Milky Way</th>
+              <td>40 хв</td>
+              <td>6+</td>
+              <td>Щодня</td>
+              <td>20:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 07 VISIT / 08 TICKETS -->
+    <section class="visit-tickets">
+      <div class="visit" id="visit">
+        <h2 class="section-title"><span class="section-number">07</span> Visit</h2>
+        <!-- Акордеон на <details>: працює без JavaScript. Тексти прикладові, заміни своїми -->
+        <div class="visit-list">
+          <details class="visit-item" name="visit">
+            <summary class="visit-summary">Квитки</summary>
+            <div class="visit-answer">
+              <p>Квитки можна забронювати онлайн у розділі Tickets або придбати в касі в день візиту. Planetarium — 250 ₴, Observatory — 300 ₴, Combo — 450 ₴.</p>
+              <p><a class="visit-link" href="#prices">Дивитися всі тарифи</a></p>
+            </div>
+          </details>
+
+          <details class="visit-item" name="visit">
+            <summary class="visit-summary">Графік роботи</summary>
+            <div class="visit-answer">
+              <p>Вівторок – неділя: 11:00 – 22:00.</p>
+              <p>Понеділок — вихідний. Час сеансів дивись у розкладі вище.</p>
+            </div>
+          </details>
+
+          <details class="visit-item" name="visit">
+            <summary class="visit-summary">Як дістатись</summary>
+            <div class="visit-answer">
+              <p>Львів, вул. Зоряна, 1 (приклад адреси).</p>
+              <p>Від центру міста — 20 хвилин трамваєм або автобусом до зупинки «Обсерваторія». Поруч є безкоштовна парковка.</p>
+            </div>
+          </details>
+
+          <details class="visit-item" name="visit">
+            <summary class="visit-summary">Перед візитом</summary>
+            <div class="visit-answer">
+              <ul class="visit-bullets">
+                <li>Приходь за 15 хвилин до початку сеансу.</li>
+                <li>Дітям до 8 років — лише з дорослими.</li>
+                <li>Вечірні спостереження залежать від погоди.</li>
+                <li>Вдягайся тепло: на терасі прохолодно навіть влітку.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="visit-item" name="visit">
+            <summary class="visit-summary">Часті питання</summary>
+            <div class="visit-answer">
+              <p><b>Чи можна повернути квиток?</b><br>Так, не пізніше ніж за 24 години до сеансу.</p>
+              <p><b>Що, якщо небо буде хмарним?</b><br>Спостереження перенесемо на іншу дату або замінимо екскурсією.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="tickets" id="tickets">
+        <h2 class="section-title"><span class="section-number">08</span> Tickets</h2>
+
+        <!-- ЗАМІНИ YOUR_FORM_ID на ID зі свого акаунта Formspree (formspree.io) -->
+        <form class="ticket-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+
+          <fieldset class="ticket-step">
+            <legend class="ticket-legend">01 / Обери формат</legend>
+            <div class="ticket-option">
+              <input type="radio" id="format-planetarium" name="format" value="planetarium" required>
+              <label for="format-planetarium"><b>Planetarium</b> Повнокупольний сеанс · 250 ₴</label>
+            </div>
+            <div class="ticket-option">
+              <input type="radio" id="format-observatory" name="format" value="observatory">
+              <label for="format-observatory"><b>Observatory</b> Вечірнє спостереження · 300 ₴</label>
+            </div>
+            <div class="ticket-option">
+              <input type="radio" id="format-combo" name="format" value="combo">
+              <label for="format-combo"><b>Combo</b> Планетарій + обсерваторія · 450 ₴</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="ticket-step">
+            <legend class="ticket-legend">02 / Дата та час</legend>
+            <div class="ticket-row">
+              <div class="ticket-field">
+                <label for="visit-date">Дата</label>
+                <input type="date" id="visit-date" name="date" required>
+              </div>
+              <div class="ticket-field">
+                <label for="visit-time">Час</label>
+                <select id="visit-time" name="time" required>
+                  <option value="">Оберіть час</option>
+                  <option value="12:00">12:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="20:00">20:00</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="ticket-step">
+            <legend class="ticket-legend">03 / Квитки</legend>
+            <div class="ticket-row">
+              <div class="ticket-counter">
+                <label for="count-adult">Дорослі</label>
+                <input type="number" id="count-adult" name="adults" min="1" max="10" value="1" required>
+              </div>
+              <div class="ticket-counter">
+                <label for="count-child">Студенти / діти</label>
+                <input type="number" id="count-child" name="children" min="0" max="10" value="0">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="ticket-step">
+            <legend class="ticket-legend">04 / Контактні дані</legend>
+            <div class="ticket-field">
+              <label for="guest-name">Ім'я</label>
+              <input type="text" id="guest-name" name="name" placeholder="Введіть ваше ім'я" minlength="2" maxlength="60" autocomplete="name" required>
+            </div>
+            <div class="ticket-field">
+              <label for="guest-phone">Телефон</label>
+              <input type="tel" id="guest-phone" name="phone" placeholder="+380 XX XXX XX XX" pattern="\+?[0-9 ]{10,17}" title="Телефон у форматі +380 XX XXX XX XX" autocomplete="tel" required>
+            </div>
+            <div class="ticket-field">
+              <label for="guest-email">Email</label>
+              <input type="email" id="guest-email" name="email" placeholder="example@email.com" autocomplete="email" required>
+            </div>
+            <div class="ticket-field">
+              <label for="guest-note">Коментар (необов'язково)</label>
+              <textarea id="guest-note" name="note" rows="3" maxlength="300"></textarea>
+            </div>
+
+            <div class="ticket-option">
+              <input type="checkbox" id="guest-consent" name="consent" value="yes" required>
+              <label for="guest-consent">Погоджуюсь на обробку персональних даних для зв'язку щодо бронювання</label>
+            </div>
+
+            <!-- Службові поля: тема листа і пастка для спам-ботів -->
+            <input type="hidden" name="_subject" value="Нове бронювання ASTRA">
+            <div class="honeypot" aria-hidden="true">
+              <label for="guest-website">Не заповнюйте це поле</label>
+              <input type="text" id="guest-website" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+          </fieldset>
+
+          <button class="button button-primary" type="submit">Купити квитки</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-col">
+      <p class="footer-label">Contact:</p>
+      <p>Львів, Україна</p>
+      <p>+380 XX XXX XX XX</p>
+      <p>hello@astra.space</p>
+    </div>
+    <div class="footer-col footer-center">
+      <p class="footer-brand">ASTRA</p>
+      <p>Observatory &amp; Planetarium</p>
+      <p>Відкрий Всесвіт ближче.</p>
+    </div>
+    <div class="footer-col footer-right">
+      <p class="footer-label">Follow</p>
+      <p>Instagram</p>
+      <p>Telegram</p>
+      <p>YouTube</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ASTRA</span>
+      <span>Privacy Policy</span>
+      <span>Terms of Use</span>
+      <span>49°50′ N · 24°01′ E</span>
+    </div>
+  </footer>
+
+</body>
+</html>
